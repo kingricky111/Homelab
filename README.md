@@ -1,8 +1,8 @@
-# Kubernetes Homelab Platform
+# Homelab K8s Cluster
 
 A production-style Kubernetes platform built on bare-metal infrastructure to simulate a real DevOps / platform engineering environment.
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-Platform-blue)
+![Kubernetes](https://img.shields.io/badge/Homelab-K8s_Cluster-blue)
 ![GitOps](https://img.shields.io/badge/GitOps-ArgoCD-orange)
 ![Observability](https://img.shields.io/badge/Observability-Prometheus%20Grafana-green)
 ![Logging](https://img.shields.io/badge/Logging-Loki-purple)
