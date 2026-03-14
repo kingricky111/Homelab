@@ -1,6 +1,18 @@
 # Homelab K8s Cluster
 
-A production-style Kubernetes platform built on bare-metal infrastructure to simulate a real DevOps / platform engineering environment.
+## Project Summary
+
+This project simulates the responsibilities of a **DevOps / Platform Engineer** by designing 
+and operating a production-style Kubernetes cluster on bare-metal hardware.
+
+Key capabilities demonstrated:
+
+- Bare-metal Kubernetes cluster built with **kubeadm**
+- **GitOps deployment model** using Argo CD with app-of-apps pattern
+- Full **observability stack** (Prometheus, Grafana, Loki + Alloy)
+- **Automated TLS** with cert-manager and internal CA
+- **Ingress routing** with ingress-nginx
+- **Private cluster access** via Tailscale
 
 ![Kubernetes](https://img.shields.io/badge/Homelab-K8s_Cluster-blue)
 ![GitOps](https://img.shields.io/badge/GitOps-ArgoCD-orange)
@@ -10,6 +22,7 @@ A production-style Kubernetes platform built on bare-metal infrastructure to sim
 ---
 
 ## Cluster Topology
+Bare-metal Kubernetes cluster built with kubeadm.
 
 <img src="assets/cluster-diagram.png" width="600" alt="Cluster Diagram" />
 
