@@ -14,6 +14,12 @@ Key capabilities demonstrated:
 - **Ingress routing** with ingress-nginx
 - **Private cluster access** via Tailscale
 
+## Repository
+
+Platform manifests and Helm values are managed in the GitOps repository:
+
+[k8s-platform](https://github.com/kingricky111/k8s-platform)
+
 ![Kubernetes](https://img.shields.io/badge/Homelab-K8s_Cluster-blue)
 ![GitOps](https://img.shields.io/badge/GitOps-ArgoCD-orange)
 ![Observability](https://img.shields.io/badge/Observability-Prometheus%20Grafana-green)
