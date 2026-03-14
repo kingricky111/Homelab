@@ -49,8 +49,13 @@ Platform is managed using an **app-of-apps** pattern via Argo CD.
 
 ## Screenshots
 
-_Coming soon — Argo CD, Grafana, Loki, Lens_
+### Argo CD — All platform services synced and healthy
+9 applications deployed and managed through GitOps via app-of-apps pattern.
+![Argo CD Dashboard](assets/argocd-dashboard.png)
 
+### Grafana — Kubernetes workload metrics
+Real-time CPU and memory monitoring powered by Prometheus.
+![Grafana Dashboard](assets/grafana-dashboard.png)
 ---
 
 ## Docs
