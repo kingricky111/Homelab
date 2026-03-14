@@ -73,6 +73,3 @@ Real-time CPU and memory monitoring powered by Prometheus.
 ![Grafana Dashboard](assets/grafana-dashboard.png)
 ---
 
-## Docs
-
-See [`/docs`](./docs) for architecture diagrams, networking notes, and observability details.
