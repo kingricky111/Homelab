@@ -17,9 +17,6 @@ A production-style Kubernetes platform built on bare-metal infrastructure to sim
 
 ## Platform Services
 
-<table>
-  <tr>
-    <td>
 
 | Category | Tool |
 |----------|------|
@@ -31,12 +28,6 @@ A production-style Kubernetes platform built on bare-metal infrastructure to sim
 | Logging | Loki + Alloy |
 | Networking | Tailscale |
 
-   </td>
-    <td>
-      <img src="assets/platform-grid.png" width="300" alt="Platform Tools" />
-    </td>
-  </tr>
-</table>
 
 ---
 
