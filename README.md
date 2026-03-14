@@ -52,16 +52,25 @@ Bare-metal Kubernetes cluster built with kubeadm.
 
 ## Repository Structure
 ```
-k8s-platform/
-├── bootstrap/
-│   └── root-app/
-├── argocd/
-│   └── applications/
-└── platform/
-    ├── ingress-nginx/
-    ├── cert-manager/
-    ├── monitoring/
-    └── logging/
+k8s-platform
+│
+├── bootstrap
+│   └── root-app
+│        └── platform-root.yaml
+│
+├── argocd
+│   └── applications
+│        ├── cert-manager.yaml
+│        ├── kube-prometheus-stack.yaml
+│        ├── loki.yaml
+│        └── alloy.yaml
+│
+├── platform
+│   ├── cert-manager
+│   ├── monitoring
+│   └── logging
+│
+└── docs
 ```
 
 Platform is managed using an **app-of-apps** pattern via Argo CD.
