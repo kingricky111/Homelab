@@ -71,5 +71,6 @@ Platform is managed using an **app-of-apps** pattern via Argo CD.
 ### Grafana — Kubernetes workload metrics
 Real-time CPU and memory monitoring powered by Prometheus.
 ![Grafana Dashboard](assets/grafana-dashboard.png)
+
 ---
 
